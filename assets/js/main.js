@@ -358,7 +358,14 @@
     $$('[data-p-price]').forEach(function (el) { el.textContent = p.price || 'По запросу'; });
 
     var media = $('[data-p-media]');
-    if (media && p.ph) media.classList.add(p.ph);
+    if (media) {
+      if (p.img) {
+        var mr = media.parentNode;
+        if (mr) mr.innerHTML = '<img src="' + esc(p.img) + '" alt="' + esc(p.title) + '" loading="lazy" decoding="async">';
+      } else if (p.ph) {
+        media.classList.add(p.ph);
+      }
+    }
 
     var waText = NB.WA_TEXT.procedure(p.title);
     $$('[data-p-wa]').forEach(function (el) {
@@ -385,7 +392,7 @@
       rel.innerHTML = others.map(function (o, i) {
         return '' +
           '<article class="card" data-reveal data-d="' + i * 90 + '">' +
-          '<div class="card__media"><div class="ratio r-4-5"><div class="ph ' + (o.ph || '') + '"></div></div></div>' +
+          '<div class="card__media"><div class="ratio r-4-5">' + (o.img ? '<img src="' + esc(o.img) + '" alt="' + esc(o.title) + '" loading="lazy" decoding="async">' : '<div class="ph ' + (o.ph || '') + '"></div>') + '</div></div>' +
           '<h3 class="card__t">' + esc(o.title) + '</h3>' +
           '<p class="card__d">' + esc(o.short) + '</p>' +
           '<div class="card__f"><span>Подробнее</span>' +

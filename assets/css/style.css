@@ -786,3 +786,7 @@ html.no-logo-img .logo--full .logo__word{display:block;font-size:11px;letter-spa
   .dl__v{text-align:left}
 }
 @media (max-width:380px){:root{--gut:18px}}
+
+/* галерея интерьера — две крупные вертикальные фотографии */
+.gal--2{grid-template-columns:repeat(2,1fr);max-width:820px;margin-inline:auto}
+@media (max-width:560px){.gal--2{grid-template-columns:1fr;max-width:420px}}

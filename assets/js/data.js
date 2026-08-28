@@ -14,9 +14,8 @@ window.NB = (function () {
     instagramHandle: '@nurzhaina_beauty',
     // Подборка «Отзывы» в Instagram Stories Highlights
     instagramReviews: 'https://www.instagram.com/stories/highlights/17963641731058239/',
-    // Раздел «Результаты» в Instagram — вставьте ссылку, когда будет готова.
-    // Пока пусто — кнопка ведёт в профиль Instagram.
-    instagramResults: '',
+    // Раздел «Результаты» — сторис-хайлайт «Результат» в Instagram.
+    instagramResults: 'https://www.instagram.com/stories/highlights/18050631842189216/',
     // Адрес пока не предоставлен текстом — на карте показан город.
     // Когда появится точка: впишите координаты, и карта встанет на неё.
     address: null,
@@ -62,6 +61,7 @@ window.NB = (function () {
   const PROCEDURES = [
     {
       id: 'omolozhenie',
+      img: 'assets/img/procedures/omolozhenie.jpg',
       cat: 'Омоложение',
       title: 'Омоложение',
       short:
@@ -77,6 +77,7 @@ window.NB = (function () {
     },
     {
       id: 'lifting',
+      img: 'assets/img/procedures/lifting.jpg',
       cat: 'Лифтинг',
       title: 'Лифтинг',
       short:
@@ -92,6 +93,7 @@ window.NB = (function () {
     },
     {
       id: 'kachestvo-kozhi',
+      img: 'assets/img/procedures/kachestvo-kozhi.jpg',
       cat: 'Улучшение качества кожи',
       title: 'Улучшение качества кожи',
       short:
@@ -107,6 +109,7 @@ window.NB = (function () {
     },
     {
       id: 'oval-lica',
+      img: 'assets/img/procedures/oval-lica.jpg',
       cat: 'Коррекция овала лица',
       title: 'Коррекция овала лица',
       short:
@@ -122,6 +125,7 @@ window.NB = (function () {
     },
     {
       id: 'uhod',
+      img: 'assets/img/interior/interior-2.jpg',
       cat: 'Уход за кожей',
       title: 'Уход за кожей',
       short:
@@ -137,6 +141,7 @@ window.NB = (function () {
     },
     {
       id: 'apparatnye',
+      img: 'assets/img/procedures/apparatnye.jpg',
       cat: 'Аппаратные процедуры',
       title: 'Аппаратные процедуры',
       short:
